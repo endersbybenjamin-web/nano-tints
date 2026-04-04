@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0a0a0a;
+  --color-foreground: #e4e4e7;
+
+  --color-dark: #050505;
+  --color-dark-800: #0a0a0a;
+  --color-dark-700: #111111;
+  --color-dark-600: #181818;
+  --color-dark-500: #1f1f1f;
+  --color-dark-400: #2a2a2a;
+
+  --color-red: #dd1d1d;
+  --color-red-light: #ef4444;
+  --color-red-dark: #b91c1c;
+
+  --color-surface: #0e0e0e;
+  --color-surface-light: #141414;
+
+  --color-gray-800: #1c1c1c;
+  --color-gray-700: #262626;
+
+  --font-heading: var(--font-montserrat);
+  --font-body: var(--font-inter);
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-dark-800); color: var(--color-foreground); }
+
+/* Carbon fiber */
+.carbon-fiber {
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(255,255,255,0.012) 2px, rgba(255,255,255,0.012) 4px),
+    repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(255,255,255,0.012) 2px, rgba(255,255,255,0.012) 4px);
+  background-size: 4px 4px;
+}
+
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeInLeft { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fadeInRight { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes scaleIn { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
+
+.card-hover { transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+.card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(221,29,29,0.08), 0 8px 16px rgba(0,0,0,0.4); }
+
+img { transition: opacity 0.3s ease; }
